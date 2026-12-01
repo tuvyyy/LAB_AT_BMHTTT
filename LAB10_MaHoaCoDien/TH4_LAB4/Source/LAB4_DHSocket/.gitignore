@@ -1,0 +1,33 @@
+# Maven and IDE build files
+target/
+*.class
+nbproject/private/
+.idea/
+.vscode/
+*.iml
+
+# Runtime key exchange data and generated ciphertext files
+data_lab4/
+descs_ciphertext.txt
+
+# Local configuration, credentials, and logs
+.env
+.env.*
+*.local.properties
+*.log
+
+# Generated cryptographic key files
+*.pub
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Temporary and automation helper files
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+*.ps1
+*.py
