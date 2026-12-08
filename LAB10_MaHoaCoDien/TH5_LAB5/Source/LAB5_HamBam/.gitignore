@@ -1,0 +1,16 @@
+target/
+*.class
+*.log
+*.tmp
+.nb-gradle/
+nbactions.xml
+nb-configuration.xml
+.idea/
+*.iml
+.vscode/
+.env
+local.properties
+*.key
+*.p12
+*.pfx
+*.jks
