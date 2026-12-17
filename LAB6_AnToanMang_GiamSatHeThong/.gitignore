@@ -1,0 +1,29 @@
+# Môi trường ảo Python
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dữ liệu bắt gói và nhật ký
+*.pcap
+*.pcapng
+*.log
+
+# Biến môi trường, token và thông tin đăng nhập
+.env
+.env.*
+*token*
+*secret*
+*credentials*
+
+# Minh chứng có thể chứa thông tin cá nhân
+minh_chung/
+nop_bai/
+
+# File tạm hệ thống / IDE
+.DS_Store
+Thumbs.db
+*.tmp
